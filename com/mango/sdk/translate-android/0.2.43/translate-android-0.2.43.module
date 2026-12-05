@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.mango.sdk",
+    "module": "translate-android",
+    "version": "0.2.43",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "translate-android-0.2.43.aar",
+          "url": "translate-android-0.2.43.aar",
+          "size": 1383220,
+          "sha512": "1c6e2ac8c837127f7acae1183abdc5295483917a28549f124d969443c7586a23734544c9fbf4cb3398564eb3c33161d327c2746b15720be0f176029ed903c39b",
+          "sha256": "72e8149dafa20f72b4a6f52d05f021cd8e58e3c96ea138fe6b5a6cae98d0b03d",
+          "sha1": "7ae28d4f562ee3b43ab29c811f66c81981809fec",
+          "md5": "7f019926f1fd2a404884dd283a906c4f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava2",
+          "module": "rxjava",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava2",
+          "module": "rxandroid",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-scalars",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "adapter-rxjava2",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "translate-android-0.2.43.aar",
+          "url": "translate-android-0.2.43.aar",
+          "size": 1383220,
+          "sha512": "1c6e2ac8c837127f7acae1183abdc5295483917a28549f124d969443c7586a23734544c9fbf4cb3398564eb3c33161d327c2746b15720be0f176029ed903c39b",
+          "sha256": "72e8149dafa20f72b4a6f52d05f021cd8e58e3c96ea138fe6b5a6cae98d0b03d",
+          "sha1": "7ae28d4f562ee3b43ab29c811f66c81981809fec",
+          "md5": "7f019926f1fd2a404884dd283a906c4f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "translate-android-0.2.43-sources.jar",
+          "url": "translate-android-0.2.43-sources.jar",
+          "size": 324264,
+          "sha512": "f6b89bb56c93b41e6d8e96e3568535a4f2770d00df90e36bd2002d6d5e9aa8160389b0537a436d96042872fd8ca9ffc2902103c6be84063983a00fe77a823967",
+          "sha256": "630d525c26460e0d445aafd16adaa619596208b2da6fa844209cca31a58ba1c3",
+          "sha1": "f1d0660a20515a50bbe10af80b1ccc3a63563286",
+          "md5": "ad2bfe5de944e90e8fca2f2da3a17882"
+        }
+      ]
+    }
+  ]
+}
